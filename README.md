@@ -6,6 +6,10 @@ A hand-less Wear OS watch face. Time is not drawn with hands or numerals but **c
 
 Developed and tested on the Samsung Galaxy Watch Ultra (2025, 480 × 480 round AMOLED). Built with the [Watch Face Format](https://developer.android.com/training/wearables/wff) (v2): the watch face is pure XML plus one font, with no app code.
 
+## Download
+
+A signed APK is attached to the [latest release](https://github.com/Eastman1734/bauhaus-time-watchface/releases/latest). Install it with ADB (see below).
+
 ## The concept
 
 The face is a museum poster, not a dial. It follows three rules:
@@ -108,4 +112,5 @@ docs/index.html               browser demo (GitHub Pages)
 ## License
 
 MIT. See [LICENSE](LICENSE).
+
 
