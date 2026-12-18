@@ -134,7 +134,8 @@ docs/index.html               browser demo (GitHub Pages)
 
 ## License
 
-MIT. See [LICENSE](LICENSE).
+Free for private individuals and personal use. Companies and any commercial use need a paid license agreed with the author. Optional donations are welcome. See [LICENSE](LICENSE).
+
 
 
 

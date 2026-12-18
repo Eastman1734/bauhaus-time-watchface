@@ -1,22 +1,43 @@
-MIT License
+Bauhaus Time Personal-Use License
 
-Copyright (c) 2026 Eastman1734
+Copyright (c) 2026 Eastman1734. All rights reserved, except as granted below.
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+"Software" means this repository: the watch face, its source code, generator
+scripts, the "Bauhaus Digits" font, artwork, documentation and demo.
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+1. FREE FOR INDIVIDUALS
+   Any private individual may, free of charge and for personal,
+   non-commercial purposes: use the Software, install it on their own
+   devices, copy it, study it, and modify it for their own use. They may
+   share the Software, modified or not, with other individuals free of
+   charge, provided this license text and the copyright notice stay intact.
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+2. COMPANIES AND COMMERCIAL USE REQUIRE A PAID LICENSE
+   Any use by or for a company, organization or other business, and any
+   commercial use, requires a separate written license agreed with the
+   author. Commercial use includes, without limitation: use in a
+   for-profit or revenue-generating context; selling, renting or bundling
+   the Software; distributing it through paid, subscription or
+   ad-supported channels or app stores; preinstalling it on devices;
+   using its design, code or font in a commercial product or client work.
+   To request a license, contact the author through https://github.com/Eastman1734
 
+3. OPTIONAL DONATIONS
+   Individuals who enjoy the Software are welcome, but never required, to
+   thank the author with a voluntary donation. A donation does not grant a
+   commercial license and does not create any support obligation.
+
+4. EARLIER VERSIONS
+   Copies obtained under the MIT License before this license was adopted
+   (including the v1.0.0 release) remain governed by the terms under which
+   they were obtained.
+
+5. TERMINATION
+   Rights under this license end automatically if you violate it.
+
+6. NO WARRANTY
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED, INCLUDING THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A
+   PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHOR BE
+   LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY ARISING FROM, OUT OF OR
+   IN CONNECTION WITH THE SOFTWARE OR ITS USE.
